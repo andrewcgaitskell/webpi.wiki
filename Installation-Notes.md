@@ -10,4 +10,18 @@ sudo apt-get upgrade --fix-missing
 ## installed git
 sudo apt-get install git
 
+## install pip (Python 2.7)
+sudo apt-get install python-pip
+
+## install virtualenv
+sudo apt-get install python-virtualenv
+
+## create the virtual environment
+mkdir myproject
+cd myproject
+virtualenv venv
+
+## Activate the venv
+_pi@webpi:~/webpi/myproject $_ **. venv/bin/activate**
+
 
