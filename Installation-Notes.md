@@ -36,7 +36,9 @@ sudo pip install Flask
 ## Just in Virtual Environment
 
 . venv/bin/activate
+
 pip install Flask
+
 deactivate
 
 
