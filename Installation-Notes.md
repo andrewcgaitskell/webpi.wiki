@@ -45,3 +45,9 @@ deactivate
 
 sudo apt-get install screen
 
+screen
+
+to exit : ctrl a then d
+
+to resume : screen -r
+
