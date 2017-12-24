@@ -41,5 +41,7 @@ pip install Flask
 
 deactivate
 
+## Leave it Running and be able to connect to it later
 
+sudo apt-get install screen
 
