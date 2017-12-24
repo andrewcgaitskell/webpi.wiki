@@ -24,4 +24,20 @@ virtualenv venv
 ## Activate the venv
 _pi@webpi:~/webpi/myproject $_ **. venv/bin/activate**
 
+## Deactivate
+deactivate
+
+# Install Flask
+
+## System Wide
+
+sudo pip install Flask
+
+## Just in Virtual Environment
+
+. venv/bin/activate
+pip install Flask
+deactivate
+
+
 
