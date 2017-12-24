@@ -51,3 +51,6 @@ to exit : ctrl a then d
 
 to resume : screen -r
 
+## creating api services
+
+sudo pip install flask_restful
