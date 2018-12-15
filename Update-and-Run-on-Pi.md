@@ -1,3 +1,9 @@
+screen
+
+to exit : ctrl a then d
+
+to resume : screen -r
+
 cd ~/webpi
 
 git pull origin master
