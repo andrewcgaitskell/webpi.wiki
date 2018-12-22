@@ -21,11 +21,12 @@ deactivate
 
 # Install Flask
 ## Just in Virtual Environment
+
+source bin/activate
+
 pip install Flask
 
-venv/bin/activate
-
-
+pip install bluepy
 
 deactivate
 
